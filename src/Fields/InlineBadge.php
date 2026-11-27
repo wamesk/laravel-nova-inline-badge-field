@@ -294,6 +294,11 @@ class InlineBadge extends Field
             'label' => $this->resolveLabel(),
             'typeClass' => $this->resolveBadgeClasses(),
             'icon' => $this->withIcons ? $this->resolveIcon() : null,
+            // Mappings the inline editor needs to re-resolve the badge client-side after a change
+            'types' => $this->types,
+            'map' => $this->map ?? [],
+            'withIcons' => $this->withIcons,
+            'icons' => $this->withIcons ? $this->icons : [],
             'resource_data' => $this->resource?->getAttributes(),
         ]);
     }

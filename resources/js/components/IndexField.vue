@@ -27,7 +27,7 @@
             <template #icon>
                 <Loader v-if="loader" width="20" class="mr-1" />
                 <span v-else-if="field.icon" class="mr-1 -ml-1">
-                    <Icon :solid="true" :type="field.icon" />
+                    <Icon :key="field.icon" :solid="true" :type="field.icon" />
                 </span>
             </template>
         </Badge>

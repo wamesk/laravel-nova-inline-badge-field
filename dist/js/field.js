@@ -185,10 +185,11 @@ function render(_ctx, _cache, $props, $setup, $data, $options) {
             key: 0,
             width: "20",
             "class": "mr-1"
-          })) : $props.field.icon ? ((0,vue__WEBPACK_IMPORTED_MODULE_0__.openBlock)(), (0,vue__WEBPACK_IMPORTED_MODULE_0__.createElementBlock)("span", _hoisted_3, [(0,vue__WEBPACK_IMPORTED_MODULE_0__.createVNode)(_component_Icon, {
+          })) : $props.field.icon ? ((0,vue__WEBPACK_IMPORTED_MODULE_0__.openBlock)(), (0,vue__WEBPACK_IMPORTED_MODULE_0__.createElementBlock)("span", _hoisted_3, [((0,vue__WEBPACK_IMPORTED_MODULE_0__.openBlock)(), (0,vue__WEBPACK_IMPORTED_MODULE_0__.createBlock)(_component_Icon, {
+            key: $props.field.icon,
             solid: true,
             type: $props.field.icon
-          }, null, 8 /* PROPS */, ["type"])])) : (0,vue__WEBPACK_IMPORTED_MODULE_0__.createCommentVNode)("v-if", true)];
+          }, null, 8 /* PROPS */, ["type"]))])) : (0,vue__WEBPACK_IMPORTED_MODULE_0__.createCommentVNode)("v-if", true)];
         }),
         _: 1 /* STABLE */
       }, 8 /* PROPS */, ["label", "extra-classes", "style", "onClick"])) : ((0,vue__WEBPACK_IMPORTED_MODULE_0__.openBlock)(), (0,vue__WEBPACK_IMPORTED_MODULE_0__.createElementBlock)("div", {
@@ -326,10 +327,11 @@ function render(_ctx, _cache, $props, $setup, $data, $options) {
         key: 0,
         width: "20",
         "class": "mr-1"
-      })) : $props.field.icon ? ((0,vue__WEBPACK_IMPORTED_MODULE_0__.openBlock)(), (0,vue__WEBPACK_IMPORTED_MODULE_0__.createElementBlock)("span", _hoisted_4, [(0,vue__WEBPACK_IMPORTED_MODULE_0__.createVNode)(_component_Icon, {
+      })) : $props.field.icon ? ((0,vue__WEBPACK_IMPORTED_MODULE_0__.openBlock)(), (0,vue__WEBPACK_IMPORTED_MODULE_0__.createElementBlock)("span", _hoisted_4, [((0,vue__WEBPACK_IMPORTED_MODULE_0__.openBlock)(), (0,vue__WEBPACK_IMPORTED_MODULE_0__.createBlock)(_component_Icon, {
+        key: $props.field.icon,
         solid: true,
         type: $props.field.icon
-      }, null, 8 /* PROPS */, ["type"])])) : (0,vue__WEBPACK_IMPORTED_MODULE_0__.createCommentVNode)("v-if", true)];
+      }, null, 8 /* PROPS */, ["type"]))])) : (0,vue__WEBPACK_IMPORTED_MODULE_0__.createCommentVNode)("v-if", true)];
     }),
     _: 1 /* STABLE */
   }, 8 /* PROPS */, ["label", "extra-classes", "style", "onClick"])) : ((0,vue__WEBPACK_IMPORTED_MODULE_0__.openBlock)(), (0,vue__WEBPACK_IMPORTED_MODULE_0__.createElementBlock)("div", {
@@ -4956,13 +4958,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ });
 /* harmony import */ var _DetailField_vue_vue_type_template_id_0224618e__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./DetailField.vue?vue&type=template&id=0224618e */ "./resources/js/components/DetailField.vue?vue&type=template&id=0224618e");
 /* harmony import */ var _DetailField_vue_vue_type_script_lang_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./DetailField.vue?vue&type=script&lang=js */ "./resources/js/components/DetailField.vue?vue&type=script&lang=js");
-/* harmony import */ var _Users_sucho_WAME_Laravel_daka_vendor_wamesk_laravel_nova_inline_badge_field_node_modules_vue_loader_dist_exportHelper_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./node_modules/vue-loader/dist/exportHelper.js */ "./node_modules/vue-loader/dist/exportHelper.js");
+/* harmony import */ var _private_tmp_inline_badge_build_wOhV_node_modules_vue_loader_dist_exportHelper_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./node_modules/vue-loader/dist/exportHelper.js */ "./node_modules/vue-loader/dist/exportHelper.js");
 
 
 
 
 ;
-const __exports__ = /*#__PURE__*/(0,_Users_sucho_WAME_Laravel_daka_vendor_wamesk_laravel_nova_inline_badge_field_node_modules_vue_loader_dist_exportHelper_js__WEBPACK_IMPORTED_MODULE_2__["default"])(_DetailField_vue_vue_type_script_lang_js__WEBPACK_IMPORTED_MODULE_1__["default"], [['render',_DetailField_vue_vue_type_template_id_0224618e__WEBPACK_IMPORTED_MODULE_0__.render],['__file',"resources/js/components/DetailField.vue"]])
+const __exports__ = /*#__PURE__*/(0,_private_tmp_inline_badge_build_wOhV_node_modules_vue_loader_dist_exportHelper_js__WEBPACK_IMPORTED_MODULE_2__["default"])(_DetailField_vue_vue_type_script_lang_js__WEBPACK_IMPORTED_MODULE_1__["default"], [['render',_DetailField_vue_vue_type_template_id_0224618e__WEBPACK_IMPORTED_MODULE_0__.render],['__file',"resources/js/components/DetailField.vue"]])
 /* hot reload */
 if (false) {}
 
@@ -5016,13 +5018,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ });
 /* harmony import */ var _FormField_vue_vue_type_template_id_c023248a__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./FormField.vue?vue&type=template&id=c023248a */ "./resources/js/components/FormField.vue?vue&type=template&id=c023248a");
 /* harmony import */ var _FormField_vue_vue_type_script_lang_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./FormField.vue?vue&type=script&lang=js */ "./resources/js/components/FormField.vue?vue&type=script&lang=js");
-/* harmony import */ var _Users_sucho_WAME_Laravel_daka_vendor_wamesk_laravel_nova_inline_badge_field_node_modules_vue_loader_dist_exportHelper_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./node_modules/vue-loader/dist/exportHelper.js */ "./node_modules/vue-loader/dist/exportHelper.js");
+/* harmony import */ var _private_tmp_inline_badge_build_wOhV_node_modules_vue_loader_dist_exportHelper_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./node_modules/vue-loader/dist/exportHelper.js */ "./node_modules/vue-loader/dist/exportHelper.js");
 
 
 
 
 ;
-const __exports__ = /*#__PURE__*/(0,_Users_sucho_WAME_Laravel_daka_vendor_wamesk_laravel_nova_inline_badge_field_node_modules_vue_loader_dist_exportHelper_js__WEBPACK_IMPORTED_MODULE_2__["default"])(_FormField_vue_vue_type_script_lang_js__WEBPACK_IMPORTED_MODULE_1__["default"], [['render',_FormField_vue_vue_type_template_id_c023248a__WEBPACK_IMPORTED_MODULE_0__.render],['__file',"resources/js/components/FormField.vue"]])
+const __exports__ = /*#__PURE__*/(0,_private_tmp_inline_badge_build_wOhV_node_modules_vue_loader_dist_exportHelper_js__WEBPACK_IMPORTED_MODULE_2__["default"])(_FormField_vue_vue_type_script_lang_js__WEBPACK_IMPORTED_MODULE_1__["default"], [['render',_FormField_vue_vue_type_template_id_c023248a__WEBPACK_IMPORTED_MODULE_0__.render],['__file',"resources/js/components/FormField.vue"]])
 /* hot reload */
 if (false) {}
 
@@ -5076,13 +5078,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ });
 /* harmony import */ var _IndexField_vue_vue_type_template_id_9e63f81a__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./IndexField.vue?vue&type=template&id=9e63f81a */ "./resources/js/components/IndexField.vue?vue&type=template&id=9e63f81a");
 /* harmony import */ var _IndexField_vue_vue_type_script_lang_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./IndexField.vue?vue&type=script&lang=js */ "./resources/js/components/IndexField.vue?vue&type=script&lang=js");
-/* harmony import */ var _Users_sucho_WAME_Laravel_daka_vendor_wamesk_laravel_nova_inline_badge_field_node_modules_vue_loader_dist_exportHelper_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./node_modules/vue-loader/dist/exportHelper.js */ "./node_modules/vue-loader/dist/exportHelper.js");
+/* harmony import */ var _private_tmp_inline_badge_build_wOhV_node_modules_vue_loader_dist_exportHelper_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./node_modules/vue-loader/dist/exportHelper.js */ "./node_modules/vue-loader/dist/exportHelper.js");
 
 
 
 
 ;
-const __exports__ = /*#__PURE__*/(0,_Users_sucho_WAME_Laravel_daka_vendor_wamesk_laravel_nova_inline_badge_field_node_modules_vue_loader_dist_exportHelper_js__WEBPACK_IMPORTED_MODULE_2__["default"])(_IndexField_vue_vue_type_script_lang_js__WEBPACK_IMPORTED_MODULE_1__["default"], [['render',_IndexField_vue_vue_type_template_id_9e63f81a__WEBPACK_IMPORTED_MODULE_0__.render],['__file',"resources/js/components/IndexField.vue"]])
+const __exports__ = /*#__PURE__*/(0,_private_tmp_inline_badge_build_wOhV_node_modules_vue_loader_dist_exportHelper_js__WEBPACK_IMPORTED_MODULE_2__["default"])(_IndexField_vue_vue_type_script_lang_js__WEBPACK_IMPORTED_MODULE_1__["default"], [['render',_IndexField_vue_vue_type_template_id_9e63f81a__WEBPACK_IMPORTED_MODULE_0__.render],['__file',"resources/js/components/IndexField.vue"]])
 /* hot reload */
 if (false) {}
 
@@ -5172,10 +5174,24 @@ function _asyncToGenerator(n) { return function () { var t = this, e = arguments
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = ({
   mixins: [laravel_nova__WEBPACK_IMPORTED_MODULE_0__.FormField, laravel_nova__WEBPACK_IMPORTED_MODULE_0__.HandlesValidationErrors],
   methods: {
+    /**
+     * Re-resolve the badge (value, label, CSS class, icon) for the given value,
+     * mirroring InlineBadge::resolveBadgeClasses() / resolveIcon() on the backend.
+     */
+    applyBadgeValue: function applyBadgeValue(value) {
+      var _this$field$map$value, _this$field$map, _this$field$options$f, _this$field$types$map, _this$field$types, _this$field$icons$map, _this$field$icons;
+      var mappedValue = (_this$field$map$value = (_this$field$map = this.field.map) === null || _this$field$map === void 0 ? void 0 : _this$field$map[value]) !== null && _this$field$map$value !== void 0 ? _this$field$map$value : value;
+      this.value = value;
+      this.field.value = value;
+      this.field.label = (_this$field$options$f = this.field.options.find(function (item) {
+        return item.value === value;
+      })) === null || _this$field$options$f === void 0 ? void 0 : _this$field$options$f.label;
+      this.field.typeClass = (_this$field$types$map = (_this$field$types = this.field.types) === null || _this$field$types === void 0 ? void 0 : _this$field$types[mappedValue]) !== null && _this$field$types$map !== void 0 ? _this$field$types$map : '';
+      this.field.icon = this.field.withIcons ? (_this$field$icons$map = (_this$field$icons = this.field.icons) === null || _this$field$icons === void 0 ? void 0 : _this$field$icons[mappedValue]) !== null && _this$field$icons$map !== void 0 ? _this$field$icons$map : null : null;
+    },
     handleChange: function handleChange(value) {
       var _this = this;
       return _asyncToGenerator(/*#__PURE__*/_regeneratorRuntime().mark(function _callee() {
-        var _this$field$options$f;
         var selectedOption, formData, resource, key, urlParams;
         return _regeneratorRuntime().wrap(function _callee$(_context) {
           while (1) switch (_context.prev = _context.next) {
@@ -5185,12 +5201,7 @@ function _asyncToGenerator(n) { return function () { var t = this, e = arguments
               selectedOption = lodash_find__WEBPACK_IMPORTED_MODULE_1___default()(_this.currentField.options, function (v) {
                 return v.value == value.target.value;
               });
-              _this.value = selectedOption ? selectedOption.value : '';
-              _this.field.value = _this.value;
-              _this.field.label = (_this$field$options$f = _this.field.options.find(function (item) {
-                return item.value === _this.value;
-              })) === null || _this$field$options$f === void 0 ? void 0 : _this$field$options$f.label;
-              _this.field.typeClass = _this.field.types[_this.value];
+              _this.applyBadgeValue(selectedOption ? selectedOption.value : '');
               formData = new FormData(); // let resource = await getResource(this.resourceName, this.resourceId);
               resource = _this.field.resource_data;
               for (key in resource) {
@@ -5207,23 +5218,19 @@ function _asyncToGenerator(n) { return function () { var t = this, e = arguments
               urlParams.append('editing', 'true');
               urlParams.append('editMode', 'update');
               return _context.abrupt("return", Nova.request().post("/nova-api/".concat(_this.resourceName, "/").concat(_this.resourceId, "?").concat(urlParams.toString()), formData).then(function () {
+                // The new value is now persisted, so a later failed change must roll back to it
+                _this.defaultValue = _this.value;
                 Nova.success(_this.__('success', {
                   field: _this.field.name,
                   value: selectedOption.label
                 }));
               }, function (response) {
-                var _this$field$options$f2;
                 Nova.error(response);
-                _this.value = _this.defaultValue;
-                _this.field.value = _this.value;
-                _this.field.label = (_this$field$options$f2 = _this.field.options.find(function (item) {
-                  return item.value === _this.value;
-                })) === null || _this$field$options$f2 === void 0 ? void 0 : _this$field$options$f2.label;
-                _this.field.typeClass = _this.field.types[_this.value];
+                _this.applyBadgeValue(_this.defaultValue);
               })["finally"](function () {
                 _this.loader = false;
               }));
-            case 19:
+            case 16:
             case "end":
               return _context.stop();
           }

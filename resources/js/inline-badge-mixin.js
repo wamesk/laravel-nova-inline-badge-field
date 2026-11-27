@@ -9,15 +9,26 @@ export default {
     ],
 
     methods: {
+        /**
+         * Re-resolve the badge (value, label, CSS class, icon) for the given value,
+         * mirroring InlineBadge::resolveBadgeClasses() / resolveIcon() on the backend.
+         */
+        applyBadgeValue(value) {
+            const mappedValue = this.field.map?.[value] ?? value;
+
+            this.value = value;
+            this.field.value = value;
+            this.field.label = this.field.options.find(item => item.value === value)?.label;
+            this.field.typeClass = this.field.types?.[mappedValue] ?? '';
+            this.field.icon = this.field.withIcons ? (this.field.icons?.[mappedValue] ?? null) : null;
+        },
+
         async handleChange(value) {
             this.loader = true;
             this.showForm = false;
 
             let selectedOption = find(this.currentField.options, v => v.value == value.target.value);
-            this.value = selectedOption ? selectedOption.value : '';
-            this.field.value = this.value;
-            this.field.label = this.field.options.find(item => item.value === this.value)?.label;
-            this.field.typeClass = this.field.types[this.value];
+            this.applyBadgeValue(selectedOption ? selectedOption.value : '');
 
             let formData = new FormData();
 
@@ -41,14 +52,14 @@ export default {
 
             return Nova.request().post(`/nova-api/${this.resourceName}/${this.resourceId}?${urlParams.toString()}`, formData)
                 .then(() => {
+                    // The new value is now persisted, so a later failed change must roll back to it
+                    this.defaultValue = this.value;
+
                     Nova.success(this.__('success', {field: this.field.name, value: selectedOption.label}));
                 }, (response) => {
                     Nova.error(response);
 
-                    this.value = this.defaultValue;
-                    this.field.value = this.value;
-                    this.field.label = this.field.options.find(item => item.value === this.value)?.label;
-                    this.field.typeClass = this.field.types[this.value];
+                    this.applyBadgeValue(this.defaultValue);
                 })
                 .finally(() => {
                     this.loader = false;
